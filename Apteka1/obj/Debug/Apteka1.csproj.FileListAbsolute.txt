@@ -1,0 +1,13 @@
+C:\Users\Rubiko\source\repos\Apteka1\Apteka1\bin\Debug\Database1.mdf
+C:\Users\Rubiko\source\repos\Apteka1\Apteka1\bin\Debug\Database1_log.ldf
+C:\Users\Rubiko\source\repos\Apteka1\Apteka1\bin\Debug\Apteka1.exe.config
+C:\Users\Rubiko\source\repos\Apteka1\Apteka1\bin\Debug\Apteka1.exe
+C:\Users\Rubiko\source\repos\Apteka1\Apteka1\bin\Debug\Apteka1.pdb
+C:\Users\Rubiko\source\repos\Apteka1\Apteka1\obj\Debug\Apteka1.csproj.AssemblyReference.cache
+C:\Users\Rubiko\source\repos\Apteka1\Apteka1\obj\Debug\Apteka1.Form1.resources
+C:\Users\Rubiko\source\repos\Apteka1\Apteka1\obj\Debug\Apteka1.Properties.Resources.resources
+C:\Users\Rubiko\source\repos\Apteka1\Apteka1\obj\Debug\Apteka1.csproj.GenerateResource.cache
+C:\Users\Rubiko\source\repos\Apteka1\Apteka1\obj\Debug\Apteka1.csproj.CoreCompileInputs.cache
+C:\Users\Rubiko\source\repos\Apteka1\Apteka1\obj\Debug\Apteka1.exe
+C:\Users\Rubiko\source\repos\Apteka1\Apteka1\obj\Debug\Apteka1.pdb
+C:\Users\Rubiko\source\repos\Apteka1\Apteka1\obj\Debug\Apteka1.Lekarstva.resources

@@ -1,0 +1,41 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Rubiko\\source\\repos\\Apteka1\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{DECF7807-F9F2-4B73-920D-EC761E2652D7}|Apteka1\\Apteka1.csproj|c:\\users\\rubiko\\source\\repos\\apteka1\\apteka1\\lekarstva.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DECF7807-F9F2-4B73-920D-EC761E2652D7}|Apteka1\\Apteka1.csproj|solutionrelative:apteka1\\lekarstva.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 205,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Lekarstva.cs",
+              "DocumentMoniker": "C:\\Users\\Rubiko\\source\\repos\\Apteka1\\Apteka1\\Lekarstva.cs",
+              "RelativeDocumentMoniker": "Apteka1\\Lekarstva.cs",
+              "ToolTip": "C:\\Users\\Rubiko\\source\\repos\\Apteka1\\Apteka1\\Lekarstva.cs",
+              "RelativeToolTip": "Apteka1\\Lekarstva.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACcAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-20T18:52:32.936Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
